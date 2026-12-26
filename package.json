@@ -16,21 +16,21 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
-    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
     "@typescript-eslint/parser": "^8.74.0",
     "eslint": "^10.17.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "html-webpack-plugin": "^5.6.8",
     "source-map-loader": "^5.0.0",
-    "ts-loader": "^9.6.2",
+    "ts-loader": "^10.0.0",
     "ts-shader-loader": "^2.1.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2",
-    "webpack": "^5.113.0",
+    "webpack": "^5.114.2",
     "webpack-cli": "^7.3.3",
-    "webpack-dev-server": "^6.4.0"
+    "webpack-dev-server": "^6.4.1"
   },
   "overrides": {
     "body-parser": "2.4.0",
